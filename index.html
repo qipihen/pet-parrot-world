@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pet Parrot World | Premium Supplies, Toys & Organic Food</title>
+    <meta name="description" content="Pet Parrot World is your premier destination for vet-approved parrot food, durable toys, and spacious cages. Shop organic pellets and enrichment gear today." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                DEFAULT: '#154829', // New Deep Forest Green
+                hover: '#0E331D',   // Darker shade for hover
+                light: '#F2F5F3',   // Very subtle cool grey/green tint for backgrounds
+                text: '#FFFFFF',    // White text on brand bg
+              },
+              olive: {
+                DEFAULT: '#C5A059', // Changed to a Metallic Gold/Bronze to contrast elegantly with Deep Green
+                dark: '#A38343',
+                light: '#F5ECD9',
+              },
+              navy: {
+                DEFAULT: '#1F2937', // Standard Dark Gray/Navy for text
+                light: '#374151',
+                surface: '#111827'
+              },
+              paper: '#FFFFFF', // Pure white for cleaner e-commerce look
+              heading: '#154829', // Headings now match brand color
+              body: '#4B5563', // Gray-600
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            fontSize: {
+              'h1': ['52px', { lineHeight: '1.2em', letterSpacing: '-0.02em', fontWeight: '800' }],
+              'h2': ['34px', { lineHeight: '1.3em', letterSpacing: '-0.01em', fontWeight: '700' }],
+              'h3': ['24px', { lineHeight: '1.3em', fontWeight: '700' }],
+              'h4': ['20px', { lineHeight: '1.2em', fontWeight: '600' }],
+              'h5': ['17px', { lineHeight: '1.2em', fontWeight: '600' }],
+              'h6': ['15px', { lineHeight: '1.25em', fontWeight: '500' }],
+            },
+            keyframes: {
+              fadeInUp: {
+                '0%': { opacity: '0', transform: 'translateY(20px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+              fadeIn: {
+                '0%': { opacity: '0' },
+                '100%': { opacity: '1' },
+              }
+            },
+            animation: {
+              'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
+              'fade-in': 'fadeIn 1s ease-out forwards',
+            }
+          }
+        }
+      }
+    </script>
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "PetStore",
+      "name": "Pet Parrot World",
+      "image": "https://petparrotworld.com/wp-content/uploads/2025/12/cropped-cropped-pet-parrot-world-site-logo.png",
+      "description": "The ultimate D2C platform for parrot supplies. Shop vet-approved food, toys, and cages.",
+      "telephone": "1-800-AVIAN-HELP",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "123 Feather Lane",
+        "addressLocality": "Bird City",
+        "addressRegion": "CA",
+        "postalCode": "90210",
+        "addressCountry": "US"
+      },
+      "priceRange": "$$"
+    }
+    </script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+      body {
+        font-family: 'Inter', sans-serif;
+        color: #4B5563;
+        background-color: #FFFFFF;
+      }
+      h1, h2, h3, h4, h5, h6 {
+        color: #154829; 
+      }
+      .custom-scrollbar::-webkit-scrollbar {
+        width: 6px;
+      }
+      .custom-scrollbar::-webkit-scrollbar-track {
+        background: #f1f1f1; 
+      }
+      .custom-scrollbar::-webkit-scrollbar-thumb {
+        background: #d1d5db; 
+        border-radius: 10px;
+      }
+      .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+        background: #9ca3af; 
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.1/",
+    "react/": "https://esm.sh/react@^19.2.1/",
+    "react": "https://esm.sh/react@^19.2.1",
+    "lucide-react": "https://esm.sh/lucide-react@^0.560.0",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.10.1",
+    "next/": "https://esm.sh/next@^16.0.10/",
+    "next": "https://esm.sh/next@^16.0.10"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
